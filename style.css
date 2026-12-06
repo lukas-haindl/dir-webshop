@@ -121,3 +121,71 @@ img {
     outline: 3px solid #0d5c09;
     outline-offset: 3px;
 }
+.hero {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 2rem;
+    align-items: center;
+}
+
+.hero-text article {
+    max-width: none;
+}
+
+.hero-image {
+    display: flex;
+    justify-content: center;
+}
+
+.football-image {
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    border-radius: 0.5rem;
+}
+
+.pricing {
+    margin-top: 3rem;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.pricing-card {
+    background: white;
+    border-left: .35rem solid #31754b;
+    border-radius: .5rem;
+    padding: 1.5rem;
+}
+
+.pricing-card h3 {
+    margin-top: 0;
+}
+
+.price {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.pricing-card ul {
+    padding-left: 1.2rem;
+}
+
+.pricing-card button {
+    margin-top: 1rem;
+    width: 100%;
+}
+
+@media (max-width: 900px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .pricing-grid {
+        grid-template-columns: 1fr;
+    }
+}
