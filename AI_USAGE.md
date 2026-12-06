@@ -23,5 +23,3 @@ OpenAI Codex hat das Grundgerüst in einem separaten Änderungsschritt auf acht 
 ## Aufgabe 0 – Produkt, Unternehmen und Geschäftsmodell
 
 Der Studierende hat die fachlichen Inhalte für Aufgabe 0 selbst erarbeitet. OpenAI Codex hat bei der technischen Übertragung in `index.html` und `about.html`, der Strukturierung in HTML und geringfügigen sprachlichen Korrekturen geholfen.
-
-„OpenAI Codex wurde zusätzlich zur optischen Überarbeitung des bestehenden Website-Grundlayouts und des CSS-Stylings eingesetzt. Dabei wurden keine fachlichen oder rechtlichen Inhalte verändert.“

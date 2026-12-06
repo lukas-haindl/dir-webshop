@@ -1,67 +1,35 @@
-:root {
-  --green: #0D5C09;
-  --line: #ccd9cf;
-  --inset: max(1rem, calc((100% - 64rem) / 2));
-}
-
 * { box-sizing: border-box; }
 
 body {
-  margin: 0;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  background: #f7f9f6;
+  max-width: 64rem;
+  margin: auto;
+  padding: 0 1rem;
+  background: #f6f9f6;
   color: #193728;
-  font: 1rem/1.65 'Barlow', sans-serif;
-  overflow-wrap: anywhere;
+  font: 1rem/1.6 system-ui, sans-serif;
 }
 
-header, footer { padding: .85rem var(--inset); }
-header { background: white; border-top: .3rem solid var(--green); border-bottom: 1px solid var(--line); }
-footer { background: #e7eee5; border-top: 1px solid var(--line); }
-nav { display: flex; flex-wrap: wrap; gap: .4rem .75rem; }
-a { color: var(--green); text-underline-offset: .2em; }
-nav a { display: block; padding: .55rem .8rem; border-radius: .3rem; }
-nav a:hover { background: #d8e7d5; }
-nav a[aria-current="page"] { color: white; background: var(--green); font-weight: bold; }
+header, footer { padding: 1rem 0; }
+header { border-bottom: 3px solid #31754b; }
+footer { border-top: 1px solid #c7d9cb; }
+nav { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+a { color: #205936; text-underline-offset: .2em; }
+[aria-current] { font-weight: bold; }
 
-main {
-  flex: 1;
-  min-width: 0;
-  margin-inline: var(--inset);
-  padding-block: clamp(2rem, 5vw, 4rem);
-}
-main p, main ul, main ol { max-width: 70ch; }
-h1, h2, h3 { line-height: 1.2; }
-h1 { margin: 0 0 1rem; font-size: clamp(2rem, 5vw, 3.5rem); letter-spacing: -.025em; }
-h2 { margin: 2rem 0 .6rem; }
-h3 { margin: 1.5rem 0 .5rem; }
-dt { font-weight: bold; }
-dd { margin: 0 0 .6rem; }
+main { padding: clamp(2rem, 6vw, 4rem) 0; }
+h1, h2 { line-height: 1.15; overflow-wrap: anywhere; }
+h1 { margin: 0; font-size: clamp(2rem, 5vw, 3.5rem); }
 
-article, form {
-  max-width: 46rem;
-  margin-block: 1.5rem;
-  padding: clamp(1rem, 3vw, 2rem);
-  background: white;
-  border: 1px solid var(--line);
-  border-top: .25rem solid var(--green);
+article {
+  max-width: 32rem;
+  margin-top: 2rem;
+  padding: 1.5rem;
+  border-left: .35rem solid #31754b;
   border-radius: .5rem;
+  background: white;
 }
-article h2, form p:first-child { margin-top: 0; }
-article li + li { margin-top: .55rem; }
 
-@media (min-width: 55rem) {
-  main:has(> .football-image) {
-    display: grid;
-    grid-template-columns: 3fr 2fr;
-    column-gap: 2rem;
-    align-content: start;
-    align-items: center;
-  }
-  main:has(> .football-image) > :is(h1, p) { grid-column: 1 / -1; }
-}
+article h2 { margin-top: 0; }
 button {
   padding: .6rem 1rem;
   border: 0;
@@ -90,6 +58,10 @@ button {
     font-weight: 400;
     src: url('assets/fonts/barlow-v13-latin-regular.woff2')
          format('woff2');
+}
+
+body {
+    font-family: 'Barlow', sans-serif;
 }
 
 .football-image {
@@ -129,6 +101,10 @@ input, textarea {
 
 textarea {
     resize: vertical;
+}
+
+body {
+    overflow-wrap: anywhere;
 }
 
 .table-container {
