@@ -102,3 +102,22 @@ input, textarea {
 textarea {
     resize: vertical;
 }
+
+body {
+    overflow-wrap: anywhere;
+}
+
+.table-container {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+:focus-visible {
+    outline: 3px solid #0d5c09;
+    outline-offset: 3px;
+}
