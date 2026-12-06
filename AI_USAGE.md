@@ -19,3 +19,7 @@
 ## KI-generierte Vereinfachung
 
 OpenAI Codex hat das Grundgerüst in einem separaten Änderungsschritt auf acht statische HTML-Seiten und das gemeinsame Stylesheet `style.css` reduziert. Die Startseite enthält jetzt eine Produktdarstellung mit TODO-Platzhaltern und einem deaktivierten Kaufbutton. Codex hat die Navigation, den Footer und die README angepasst und die separaten Shop-, Produktdetail- und Warenkorbseiten, das bisherige Stylesheet und das gesamte JavaScript einschließlich Warenkorblogik entfernt. Die obige Tabelle dokumentiert den historischen Ausgangsstand.
+
+## Aufgabe 0 – Produkt, Unternehmen und Geschäftsmodell
+
+Der Studierende hat die fachlichen Inhalte für Aufgabe 0 selbst erarbeitet. OpenAI Codex hat bei der technischen Übertragung in `index.html` und `about.html`, der Strukturierung in HTML und geringfügigen sprachlichen Korrekturen geholfen.
