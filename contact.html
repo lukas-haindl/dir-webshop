@@ -16,7 +16,34 @@
   </header>
   <main>
     <h1>Kontakt</h1>
-    <p>TODO: Kontaktangaben ergänzen.</p>
+<p>Bei Fragen zu unserer Software können Sie uns kontaktieren.</p>
+
+<form>
+    <p>
+        <label for="name">Name</label><br>
+        <input type="text" id="name" required>
+    </p>
+
+    <p>
+        <label for="email">E-Mail</label><br>
+        <input type="email" id="email" required>
+    </p>
+
+    <p>
+        <label for="subject">Betreff</label><br>
+        <input type="text" id="subject" required>
+    </p>
+
+    <p>
+        <label for="message">Nachricht</label><br>
+        <textarea id="message" rows="6" required></textarea>
+    </p>
+
+    <button type="button" disabled>Absenden (Demo)</button>
+</form>
+
+<p>Dieses Kontaktformular dient nur zur Simulation.
+   Es werden keine Daten übermittelt.</p>
   </main>
   <footer>
     <nav aria-label="Rechtliche Seiten">

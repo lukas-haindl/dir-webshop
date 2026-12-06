@@ -89,3 +89,16 @@ th {
 tr:nth-child(even) {
     background-color: #eeeeee;
 }
+
+input, textarea {
+    width: 100%;
+    max-width: 500px;
+    padding: 10px;
+    border: 1px solid #666;
+    border-radius: 4px;
+    font: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
