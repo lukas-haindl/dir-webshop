@@ -15,3 +15,7 @@
 | `assets/js/shop.js` | Hinzufügen eines Produktplatzhalters, Ändern der Menge, Entfernen und Speicherung für die Tab-Sitzung |
 | `.nojekyll` | Konfiguration für statische Dateien auf GitHub Pages |
 | `README.md`, `AI_USAGE.md` | Projektanleitung und Dokumentation der KI-Nutzung |
+
+## KI-generierte Vereinfachung
+
+OpenAI Codex hat das Grundgerüst in einem separaten Änderungsschritt auf acht statische HTML-Seiten und das gemeinsame Stylesheet `style.css` reduziert. Die Startseite enthält jetzt eine Produktdarstellung mit TODO-Platzhaltern und einem deaktivierten Kaufbutton. Codex hat die Navigation, den Footer und die README angepasst und die separaten Shop-, Produktdetail- und Warenkorbseiten, das bisherige Stylesheet und das gesamte JavaScript einschließlich Warenkorblogik entfernt. Die obige Tabelle dokumentiert den historischen Ausgangsstand.
