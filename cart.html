@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Warenkorb | Webshop-Grundgerüst</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/shop.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="shop-name" href="index.html">[TODO: Unternehmensname]</a>
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <a href="index.html">Startseite</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">Über uns</a>
+        <a href="contact.html">Kontakt</a>
+        <a href="cart.html" aria-current="page" class="cart-link">Warenkorb</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <header class="page-heading">
+      <h1>Warenkorb</h1>
+      <p>Demo-Warenkorb für einen Produktplatzhalter.</p>
+    </header>
+    <section class="surface" aria-labelledby="cart-title">
+      <h2 id="cart-title">Deine Auswahl</h2>
+      <p role="status" data-cart-status>JavaScript wird für den Demo-Warenkorb benötigt.</p>
+      <div class="cart-item" data-cart-item hidden>
+        <div>
+          <h3><a href="product.html">[TODO: Produktname]</a></h3>
+          <p>TODO: Preis ergänzen</p>
+        </div>
+        <div class="quantity" role="group" aria-label="Menge ändern">
+          <button type="button" data-cart-change="-1" aria-label="Menge verringern">−</button>
+          <span data-cart-quantity></span>
+          <button type="button" data-cart-change="1" aria-label="Menge erhöhen">+</button>
+        </div>
+        <button class="button button-outline" type="button" data-cart-remove>Entfernen</button>
+      </div>
+      <a class="button button-outline" href="shop.html">Weiter zum Shop</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-title">Webshop-Grundgerüst</p>
+        <p>Praxisaufgabe · TU Wien</p>
+      </div>
+      <nav aria-label="Rechtliche Seiten">
+        <a href="impressum.html">Impressum</a>
+        <a href="privacy.html">Datenschutz</a>
+        <a href="license.html">Lizenzbedingungen</a>
+        <a href="accessibility.html">Barrierefreiheitserklärung</a>
+        <a href="copyright.html">Urheberrecht und Mediennachweise</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
